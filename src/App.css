@@ -1,0 +1,104 @@
+header{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+nav{
+  display: flex;align-items: center;
+  gap: 40px;
+}
+
+a{
+  text-decoration: none;
+  color: black;
+  font-size: 17px;
+}
+.btn1{
+  width: 150px;
+  height: 55px;
+  border-radius: 2px;
+  background-color: rgba(76, 175, 79, 1);
+  border: none;
+  color: white;
+}
+
+.box{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  margin-top: 70px;
+}
+h2{
+  font-size: 62px;
+  color: rgb(87, 85, 85);
+}
+nav{
+  color: rgba(76, 175, 79, 1) ;
+}
+
+.btn2{
+  width: 130px;
+  height: 40px;
+  border-radius: 2px;
+  background-color: rgba(76, 175, 79, 1);
+  border: none;
+  color: white;
+}
+
+.img1{
+  width: 400px;
+}
+
+.box2{
+  text-align: center;
+}
+h3{
+  font-size: 25px;
+}
+
+.img2{
+  width: 50px;
+}
+.car2{
+display: flex;
+justify-content: space-evenly;
+}
+
+h4{
+  font-size: 30px;
+  text-align: center;
+}
+.box4{
+  display: flex;
+  align-items: center;
+
+  justify-content: space-evenly;
+}
+.car5{
+  width: 150px;
+  text-align: center;
+}
+
+
+h5{
+  font-size: 22px;
+}
+
+
+footer{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  margin-top: 100px;
+}
+
+.lol{
+  width: 400px;
+}
+h6{
+  font-size: 35px;
+}
+.c{
+  width: 300px;
+}
